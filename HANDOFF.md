@@ -7,4 +7,5 @@
 - Bundle 4: `core/identity.mjs`, `discovery/mesh-node.mjs`, `tests/smoke-sync.mjs`, `bootstrap/verify-bundle.sh`
 - Bundle 5: `cli/node-cli.mjs`, `docs/QUICKSTART.md`, `HANDOFF.md`
 - Bundle 6: `.gitignore`, `bootstrap/daemon-unit.sh`, `HANDOFF.md`
-- Next up: live LAN UDP beacon test between two hosts and HTTP mailbox worker deployment.
+- Bundle 7: `.github/workflows/verify.yml`, `HANDOFF.md`
+- Next up: check Actions run status on `main` and add HTTP wrapper for `edge-mailbox-worker.mjs`.
