@@ -6,4 +6,5 @@
 - Bundle 3: `adapters/hal-contract.h`, `adapters/edge-mailbox-worker.mjs`, `bootstrap/daemon-unit.sh`, `HANDOFF.md`
 - Bundle 4: `core/identity.mjs`, `discovery/mesh-node.mjs`, `tests/smoke-sync.mjs`, `bootstrap/verify-bundle.sh`
 - Bundle 5: `cli/node-cli.mjs`, `docs/QUICKSTART.md`, `HANDOFF.md`
-- Next up: wire `cli/node-cli.mjs` into `bootstrap/daemon-unit.sh` and add `.gitignore`.
+- Bundle 6: `.gitignore`, `bootstrap/daemon-unit.sh`, `HANDOFF.md`
+- Next up: live LAN UDP beacon test between two hosts and HTTP mailbox worker deployment.

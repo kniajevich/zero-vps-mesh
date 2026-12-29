@@ -30,8 +30,11 @@ case "${1:-status}" in
   status) status ;;
   stop) stop ;;
   run-once)
-    # Replace with real runner once local keypair and peer allowlist are provisioned
-    echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) check env=$ENV_FILE" >> "$LOG_FILE"
+    if [ -n "${MESH_IDENTITY_FILE:-}" ] && [ -f "$MESH_IDENTITY_FILE" ] && command -v node >/dev/null 2>&1; then
+      node cli/node-cli.mjs hello "$MESH_IDENTITY_FILE" >> "$LOG_FILE"
+    else
+      echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) check env=$ENV_FILE" >> "$LOG_FILE"
+    fi
     ;;
   *) echo "usage: $0 {status|stop|run-once}" >&2; exit 2 ;;
 esac
